@@ -1,0 +1,24 @@
+season|What meteorological season is it in Sydney, Australia in January?|summer
+season|What meteorological season is it in Sydney, Australia in July?|winter
+season|What meteorological season is it in Melbourne, Australia in April?|autumn,fall
+season|What meteorological season is it in Brisbane, Australia in October?|spring
+season|In Montreal, Canada, which meteorological season includes February?|winter
+season|If it is summer in Toronto, which season is it in Sydney, Australia?|winter
+geography|Which country's capital is Wellington?|new zealand
+geography|Name the capital of Argentina.|buenos aires
+geography|Which continent contains Peru?|south america
+geography|In which country is the city of Osaka?|japan
+geography|Which Canadian province contains Halifax?|nova scotia
+geography|In which country is the city of Melbourne in the state of Victoria?|australia
+arithmetic|What is 88 minus 29?|59
+arithmetic|What is 14 times 8?|112
+arithmetic|What is one quarter of 92?|23
+arithmetic|A van leaves at 09:40 and arrives at 10:15. How many minutes elapsed?|35
+arithmetic|Five boxes each hold six pens. Three pens are removed. How many pens remain?|27
+arithmetic|What is the smallest integer greater than 100 that is divisible by 7?|105
+context|I lent my orange book to Lou, then Lou gave it to Kai. Who has the book now?|kai
+context|Eva lives above Jon. Raj lives below Jon. Who lives on the highest floor of the three?|eva
+context|The concert was originally on Friday. It was postponed by two days. On what day is it now?|sunday
+context|A blue cup is in the pantry. A yellow cup is in the sink. Which color cup is in the pantry?|blue
+context|No robot sleeps. Max is a robot. Does Max sleep? Answer yes or no.|no
+context|I moved my keys from a drawer to a bag. Then I moved the bag into the car. Are the keys still in the drawer?|no

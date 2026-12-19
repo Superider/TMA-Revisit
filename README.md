@@ -1,5 +1,7 @@
 # TMA Revisit
 
+**[Phase 3](PHASE3.md)** compares three pruning depths per layer, intermediate budgets and reconstruction. The multi-depth model reached 57.04 tokens/s versus 51.75 for the original and matched its 48/64 forced-choice score. It fell from 20 to 14 correct on 24 short-answer prompts. These models remain experimental.
+
 **[Phase 2 results and reproduction](PHASE2.md)** now compare uniform and adaptive pruning. At an average FFN reduction of 18.75%, shifting cuts away from sensitive layers raised the question score from 39 to 44 out of 64 at similar throughput. The adaptive models need a one-line Granite loader change. Uniform models run with the tested unmodified upstream revision.
 
 ## Phase 1
