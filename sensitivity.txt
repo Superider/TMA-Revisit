@@ -1,0 +1,4 @@
+Mira placed a notebook beside the window. The next morning she found a small feather between the last two pages and wondered how it had arrived.
+To average the numbers in a column, first add all the entries together, then divide the total by the number of entries.
+A small web service can keep a cache of popular requests. If a key is absent, the service queries its database and saves the result.
+Question: Which instrument helps an astronomer see distant galaxies? A) Microscope B) Telescope C) Compass D) Scale Answer: B

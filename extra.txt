@@ -1,0 +1,32 @@
+The archives contain invoices, maps, diaries and photographs. A team of volunteers is preparing a digital catalogue so that visitors can search the collection by subject, date and author without handling the fragile originals.
+Question: A clock shows 9:45. What time will it show thirty minutes later? A) 9:15 B) 10:15 C) 10:45 D) 11:00 Answer: B
+Question: Which tool would you use to drive a nail into wood? A) Hammer B) Paintbrush C) Ruler D) Wrench Answer: A
+Question: Find the odd one out. A) pear B) plum C) chair D) grape Answer: C
+Question: Which number is divisible by 9? A) 13 B) 17 C) 23 D) 27 Answer: D
+User: I have two hours to explore a town I have never visited. How should I plan the walk? Assistant: Choose one landmark near the center, check the walking route from your starting point, and leave enough time to return.
+User: Rewrite the following sentence in the past tense. The children run through the gate and wave to their friends. Assistant: The children ran through the gate and waved to their friends.
+User: Give me three different ways to organize a bookshelf. Assistant: You could sort books alphabetically by author, group them by topic, or arrange them in the order you plan to read them.
+We measured the mass of an empty container and recorded the value in grams. After adding a sample of dry sand, we measured the combined mass. The difference between these readings gives the mass of the sand.
+Le conducteur a ralenti avant le virage parce que la route etait couverte de feuilles. A la sortie du village, il a retrouve le chemin qui longe la riviere et rejoint la gare.
+La biblioteca abre de lunes a viernes. Cada estudiante puede llevar dos libros a casa y devolverlos antes de que termine el mes. Los domingos el edificio permanece cerrado.
+In a simple electrical circuit a switch can interrupt the flow of charge. Closing the switch completes the path through the wire and allows a connected lamp to light up.
+The capital of Italy is Rome. The capital of Germany is Berlin. The capital of Austria is Vienna. The capital of Portugal is Lisbon. The capital of Greece is Athens.
+Compute the product 24 times 13 by splitting 13 into 10 and 3. First multiply 24 by 10 to obtain 240. Then add 72 to get 312. The same method works for larger integers.
+Let f(x) = x^2 + 2x - 3. To evaluate f at x = 2, substitute the number for x in each term. The result is 4 + 4 - 3 = 5.
+One ticket costs seven dollars and a second ticket costs half that price. The combined cost is ten dollars and fifty cents. A customer paying with a twenty dollar bill receives nine dollars and fifty cents in change.
+A map has a scale of one centimeter to five kilometers. On the map, a hiking trail is six centimeters long. Multiplying six by five gives a real distance of thirty kilometers.
+The command line utility accepts a file name and a list of flags. If no path is specified, it reads from standard input. Diagnostic messages go to standard error so the output can be piped to a second command.
+def unique(items): return list(dict.fromkeys(items))  # preserve order while removing duplicates. The dictionary approach assumes that the individual elements can be used as keys.
+In C++, a vector holds its elements in contiguous storage. Calling push_back may cause reallocation when the current capacity is exhausted. Existing pointers and iterators can become invalid as a result.
+The JSON response was {"status":"ok","records":[{"key":"a","value":12},{"key":"b","value":18}]}. The application parsed the array and displayed one table row for each record.
+HTTP requests carry a method, a target and headers. A GET typically retrieves a resource. A POST can submit data for processing. The server response includes a status code and may contain a body.
+First check that the printer has paper. Next examine the queue and cancel any duplicate jobs. If the problem continues, restart the printer and send a one-page test document.
+Dear Alex, Thank you for inviting me to the workshop. I can attend the afternoon session but have another appointment in the morning. Would you please send me a copy of the opening presentation?
+A strong gust rattled the shutters. The dog lifted its head, listened for a moment and returned to sleep. Across the room, a candle flickered beside an unfinished game of chess.
+The streets were empty at dawn except for a delivery van parked outside the bakery. The driver carried a tray of fresh bread through the doorway and disappeared behind a cloud of steam.
+Every musician in the orchestra had received a copy of the revised score. The conductor raised her hands and waited for the room to fall silent before giving the signal to begin.
+No red cards are square. All the cards in the second envelope are red. Therefore none of the cards in the second envelope can be square. The shape of a blue card remains unknown.
+A sequence begins with two and each successive term is twice the preceding one. The first six terms are 2, 4, 8, 16, 32 and 64. The next term is 128.
+A weather forecast gives a probability of rain for a particular place and time. It does not specify exactly how long the rain will last or how much water will fall at any individual location.
+In a controlled comparison, the investigators changed one variable at a time. They repeated the measurements on several days, calculated the average and reported the range as a simple description of variability.
+At the end of the season the team reviewed its results. Although the players had scored more goals than last year, they had also allowed more goals. Their final position in the league remained unchanged.

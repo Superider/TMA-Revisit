@@ -1,0 +1,7 @@
+diff --git a/src/models/granite.cpp b/src/models/granite.cpp
+--- a/src/models/granite.cpp
++++ b/src/models/granite.cpp
+@@ -63,2 +63,3 @@
+     for (int i = 0; i < n_layer; ++i) {
++        const int64_t n_ff = hparams.n_ff(i);
+         auto & layer = layers[i];

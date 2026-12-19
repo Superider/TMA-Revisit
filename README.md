@@ -1,5 +1,9 @@
 # TMA Revisit
 
+**[Phase 2 results and reproduction](PHASE2.md)** now compare uniform and adaptive pruning. At an average FFN reduction of 18.75%, shifting cuts away from sensitive layers raised the question score from 39 to 44 out of 64 at similar throughput. The adaptive models need a one-line Granite loader change. Uniform models run with the tested unmodified upstream revision.
+
+## Phase 1
+
 Can a smaller dense feed-forward network make Granite 3.3 2B faster on a GTX 1060 without sacrificing answer quality?
 
 We measured **61.17 tokens/s at 25% FFN reduction**, up from **51.99 tokens/s**. The cost was severe. The model answered 28 of 64 multiple-choice presentations correctly, down from 48. At 3.125% reduction it answered 47 correctly but gained only 1.2% in speed. **No tested width met both research targets.**
@@ -65,6 +69,6 @@ The study uses these file tags.
 
 The measurements used Windows, a GeForce GTX 1060 6 GB at PCI 06:00.0, CUDA 12.5, Python 3.12.10, NumPy 2.5.2 and gguf 0.19.0. The probe was compiled with MSVC against existing local Pascal libraries from a modified llama.cpp tree whose checkout reported 1f3d2dc59c824fe60083845e1d114b1ce0f94642. The exact library source revision is unverified. Results come from the C API harness with 4096 context, 512 batch and microbatch, flash attention enabled and all 41 layers offloaded. The question mode was added in a second compilation against the same libraries.
 
-The standalone CMake project was configured locally. A clean upstream build and the combined study.py workflow still need an independent reproduction. The reported measurements were collected by running the component commands and aggregating their outputs. Changes in upstream tensor callback names, APIs or kernel dispatch may affect results.
+Phase 2 verified a clean upstream CMake build on the original and one reduced scalar-width GGUF. The combined study.py workflow still needs an independent reproduction. The reported measurements were collected by running the component commands and aggregating their outputs. Changes in upstream tensor callback names, APIs or kernel dispatch may affect results.
 
 For this study, the control runs were collected separately from the timed sweep. The next experiment should test whether more diverse calibration and layer sensitivity estimates improve retention before expanding the speed sweep.

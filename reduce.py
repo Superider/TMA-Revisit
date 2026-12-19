@@ -41,25 +41,36 @@ def validate(reader):
     return ts
 
 
-def open_writer(reader, path, width):
+def open_writer(reader, path, width, bias=False):
+    varying = isinstance(width, list)
     writer = gguf.GGUFWriter(path, "granite")
     for key, f in reader.fields.items():
         if key.startswith("GGUF.") or key == "general.architecture":
             continue
+        if key == FF and varying:
+            writer.add_key_value(key, width, gguf.GGUFValueType.ARRAY,
+                                 sub_type=gguf.GGUFValueType.UINT32)
+            continue
         value = width if key == FF else f.contents()
         if key == "general.name":
-            value += f" TMA FFN {width}"
+            value += " TMA adaptive FFN" if varying else f" TMA FFN {width}"
+            if bias:
+                value += " mean correction"
         writer.add_key_value(key, value, f.types[0],
                              sub_type=f.types[-1] if len(f.types) > 1 else None)
     for t in reader.tensors:
         rows, cols = t.data.shape if t.data.ndim == 2 else (0, 0)
         shape = t.data.shape
+        w = width[int(t.name.split(".")[1])] if varying and t.name.startswith("blk.") else width
         if t.name.endswith((".ffn_gate.weight", ".ffn_up.weight")):
-            shape = (width, cols)
+            shape = (w, cols)
         if t.name.endswith(".ffn_down.weight"):
-            shape = (rows, cols * width // WIDTH)
+            shape = (rows, cols * w // WIDTH)
         writer.add_tensor_info(t.name, shape, t.data.dtype,
                                int(np.prod(shape)) * t.data.itemsize, t.tensor_type)
+    if bias:
+        for i in range(LAYERS):
+            writer.add_tensor_info(f"blk.{i}.ffn_down.bias", (DIM,), np.dtype("float32"), DIM*4)
     writer.write_header_to_file()
     writer.write_kv_data_to_file()
     writer.write_ti_data_to_file()
