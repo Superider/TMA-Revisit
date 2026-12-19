@@ -1,0 +1,16 @@
+A commuter train leaves the station at eight in the morning and travels at a steady speed. To estimate its arrival time, divide the remaining distance by the average speed and add time for each scheduled stop.
+In a garden experiment, half the seedlings grew under a blue filter. The other half received sunlight. Record the height of every plant each week and compare the two groups after one month.
+The meeting opened with a review of the budget. We agreed to postpone the purchase of a second printer because repair costs were lower than anticipated. Please send the updated figures by Friday.
+Write a Python function that returns the sum of squares of the positive numbers in a list. A concise implementation is def sum_squares(xs): return sum(x*x for x in xs if x > 0).
+Question: How do you solve 3x + 4 = 19? Answer: Subtract four from both sides to get 3x = 15. Divide by three to obtain x = 5. Check the answer by substitution.
+Le matin, nous avons quitte le port avant le lever du soleil. La mer etait calme et le vent venait du nord. Au retour, les enfants ont raconte leur voyage aux voisins.
+Water moving through cracks can freeze during a cold night. As the ice expands, it presses against the rock. Repeated cycles of freezing and thawing gradually break the rock into smaller pieces.
+At the edge of the forest the path split in two. I held the map toward the light and noticed a small blue circle beside the old bridge. Someone had been here before.
+The input is a JSON object with three fields, for example {"id": 17, "active": true, "labels": ["alpha", "beta"]}. Validate the types before storing the record in the database.
+When a program reads a file in small chunks it can process more data than fits in memory. The tradeoff is that each read may require a separate system call. Buffering reduces this cost.
+A nurse hands a blue envelope to a teacher. The teacher puts it on a desk next to a yellow pencil. Where is the envelope now? It is on the desk beside the pencil.
+Consider a triangle with sides of length three, four and five. The square of the longest side equals the sum of the squares of the other two sides, so this triangle has a right angle.
+The city council voted to replace a parking lot with a public park. Supporters expect more visitors to local shops. Opponents worry about increased traffic on the surrounding streets.
+SELECT customer_id, COUNT(*) AS orders FROM sales WHERE amount > 0 GROUP BY customer_id ORDER BY orders DESC; This query lists customers by the number of positive sales associated with each account.
+Why does a violin sound different from a flute playing the same note? The instruments produce different combinations of harmonics. These additional frequencies influence the perceived character of the sound.
+First, wash the rice in cold water until the water runs clear. Transfer it to a saucepan and add the measured liquid. Cover the pan and reduce the heat once the liquid boils.

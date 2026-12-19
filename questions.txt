@@ -1,0 +1,32 @@
+What is the capital of Spain?|Madrid|Lisbon|Rome|Vienna
+Which ocean lies between Europe and North America?|Atlantic|Pacific|Indian|Arctic
+Which planet has the shortest orbit around the Sun?|Mercury|Neptune|Mars|Venus
+What is the largest organ of the human body by surface area on the outside?|skin|liver|brain|heart
+What is 17 times 6?|102|112|96|100
+How many minutes are in two and a half hours?|150|120|180|250
+Which fraction equals 0.125?|1/8|1/4|1/5|1/12
+Which of these integers is prime?|37|39|49|57
+Which data structure uses last in, first out?|stack|queue|tree|heap
+Which command creates a new Git repository in an empty directory?|git init|git status|git push|git log
+What is the value of len([1, 1, 2]) in Python?|3|2|1|4
+Which binary number represents decimal ten?|1010|1100|1001|1111
+Which word is closest in meaning to rapid?|quick|slow|narrow|rough
+What is the past tense of teach?|taught|teached|teaching|thought
+Which of these words names a color?|violet|violin|village|volume
+Complete the sentence. Neither of the two keys ___ the door.|opens|openly|opening|to open
+Ana is older than Ben. Ben is older than Cal. Who is youngest?|Cal|Ana|Ben|unknown
+A box contains three black socks and two white socks. How many socks are in it?|5|6|3|2
+A red ball is moved from the kitchen to the attic and then to the hall. Where is it now?|hall|kitchen|attic|yard
+If today is Wednesday, what day is it in three days?|Saturday|Sunday|Monday|Friday
+What chemical element has the symbol K?|potassium|krypton|calcium|sodium
+What is the SI unit of electric current?|ampere|watt|volt|ohm
+Which process turns a liquid into a gas at its surface?|evaporation|condensation|freezing|melting
+Which gas do green plants absorb during photosynthesis?|carbon dioxide|oxygen|helium|neon
+Who wrote Pride and Prejudice?|Jane Austen|Charles Dickens|Mary Shelley|George Eliot
+Which ancient civilization built the Colosseum in Rome?|Romans|Egyptians|Aztecs|Mayans
+Which country is home to Kyoto?|Japan|China|Thailand|Vietnam
+Which musical instrument typically has 88 keys?|piano|violin|flute|trumpet
+Which item is usually used to measure temperature?|thermometer|barometer|ruler|clock
+What is the safest place to store ice cream to keep it frozen?|freezer|cupboard|oven|table
+Which material is most likely to conduct electricity well?|copper|rubber|wood|glass
+A library closes at 18:00. You arrive at 17:35. How many minutes remain?|25|35|15|45

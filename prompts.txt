@@ -1,0 +1,5 @@
+Describe a tropical forest.
+Write a concise C# function that checks whether an integer is a prime number. Explain the algorithm briefly, then provide the code.
+Explain how photosynthesis works to a student in three short paragraphs.
+Describe in detail how a steam engine works.
+Write a short story about a sailor who finds a letter inside an old bottle.

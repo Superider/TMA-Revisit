@@ -1,0 +1,14 @@
+/work/
+/build/
+__pycache__/
+*.gguf
+*.bin
+*.npy
+*.npz
+*.exe
+*.dll
+*.obj
+*.lib
+*.exp
+*.log
+.venv/

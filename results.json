@@ -1,0 +1,247 @@
+{
+  "source_sha256": "ac71e9e32c0bea919b409c5918f69ca74339854b0319c5065e4e9fb6d95c4852",
+  "models": {
+    "base": {
+      "tokens": 592,
+      "perplexity": 14.600471716662579,
+      "kl": 0.0,
+      "top1_agreement": 1.0,
+      "next_token_accuracy": 0.47635135135135137,
+      "bytes": 1545303328,
+      "drop_blocks": 0,
+      "choice": {
+        "correct": 48,
+        "both": 20,
+        "total": 64,
+        "predictions": "ACBDCADCAABBCBDBBDBDBBBBACBDCADBDBCACCBBACBDCADBACBDCADBACBDCAAB"
+      },
+      "rounds": [
+        52.09456792032787,
+        51.89574900837224
+      ],
+      "pooled": 51.99496840357845,
+      "timings": [
+        [
+          "28 96 1.85527",
+          "14 96 1.8318",
+          "9 96 1.84046",
+          "18 96 1.84368"
+        ],
+        [
+          "28 96 1.84274",
+          "14 96 1.84084",
+          "9 96 1.84759",
+          "18 96 1.86828"
+        ]
+      ],
+      "cuda_model_mib": 1472.05
+    },
+    "c2": {
+      "tokens": 592,
+      "perplexity": 19.659514735865606,
+      "kl": 0.31640565756117783,
+      "top1_agreement": 0.793918918918919,
+      "next_token_accuracy": 0.46621621621621623,
+      "bytes": 1469117728,
+      "drop_blocks": 2,
+      "choice": {
+        "correct": 44,
+        "both": 18,
+        "total": 64,
+        "predictions": "ACCDCADBCCCBCBCBBDBDCBBBACBDCDDBDBCCCCCCACBDCADBACBDCADBACBDCACC"
+      },
+      "rounds": [
+        54.14734847202952,
+        53.591465559109714
+      ],
+      "pooled": 53.86797296501108,
+      "timings": [
+        [
+          "28 96 1.75378",
+          "14 96 1.7852",
+          "9 96 1.77079",
+          "18 96 1.78199"
+        ],
+        [
+          "28 96 1.78305",
+          "14 96 1.78669",
+          "9 96 1.78261",
+          "18 96 1.81297"
+        ]
+      ],
+      "cuda_model_mib": 1399.39
+    },
+    "c1": {
+      "tokens": 592,
+      "perplexity": 17.626574582728193,
+      "kl": 0.12999095022713922,
+      "top1_agreement": 0.8682432432432432,
+      "next_token_accuracy": 0.46114864864864863,
+      "bytes": 1507210528,
+      "drop_blocks": 1,
+      "choice": {
+        "correct": 47,
+        "both": 19,
+        "total": 64,
+        "predictions": "ACCDCADBCCBBCBCBBDBDBBBBACBDCADBDBCACCBBACBDCADBACBDCADBACBDCABB"
+      },
+      "rounds": [
+        53.06770001271413,
+        52.22528683106752
+      ],
+      "pooled": 52.643123491993855,
+      "timings": [
+        [
+          "28 96 1.80999",
+          "14 96 1.79626",
+          "9 96 1.81843",
+          "18 96 1.81136"
+        ],
+        [
+          "28 96 1.83726",
+          "14 96 1.83964",
+          "9 96 1.84553",
+          "18 96 1.83033"
+        ]
+      ],
+      "cuda_model_mib": 1435.73
+    },
+    "c4": {
+      "tokens": 592,
+      "perplexity": 25.03686655447129,
+      "kl": 0.561130436598081,
+      "top1_agreement": 0.731418918918919,
+      "next_token_accuracy": 0.4375,
+      "bytes": 1392932128,
+      "drop_blocks": 4,
+      "choice": {
+        "correct": 40,
+        "both": 15,
+        "total": 64,
+        "predictions": "BCCDCADCCCCCCBCBBDBDCBCCACBDCDDBDBCCCCCCACBDCADBACBDCBDBACBDCACC"
+      },
+      "rounds": [
+        52.788657037319105,
+        55.042242053993
+      ],
+      "pooled": 53.891900426293354,
+      "timings": [
+        [
+          "28 96 1.8775",
+          "14 96 1.89472",
+          "9 96 1.77075",
+          "18 96 1.73132"
+        ],
+        [
+          "28 96 1.73841",
+          "14 96 1.73064",
+          "9 96 1.73208",
+          "18 96 1.77533"
+        ]
+      ],
+      "cuda_model_mib": 1326.74
+    },
+    "c6": {
+      "tokens": 592,
+      "perplexity": 28.681546890523233,
+      "kl": 0.7339667930029268,
+      "top1_agreement": 0.6756756756756757,
+      "next_token_accuracy": 0.41216216216216217,
+      "bytes": 1316746528,
+      "drop_blocks": 6,
+      "choice": {
+        "correct": 38,
+        "both": 12,
+        "total": 64,
+        "predictions": "ACCDCADCCCCCCBABBDCDAABBACBDCDDCDACACCACACCDCADAACBDCADBBCBDCACC"
+      },
+      "rounds": [
+        39.86048829098156,
+        57.99570469312116
+      ],
+      "pooled": 47.2476403863971,
+      "timings": [
+        [
+          "28 96 2.33639",
+          "14 96 2.4729",
+          "9 96 2.51045",
+          "18 96 2.31386"
+        ],
+        [
+          "28 96 1.63397",
+          "14 96 1.6618",
+          "9 96 1.6607",
+          "18 96 1.66471"
+        ]
+      ],
+      "cuda_model_mib": 1254.08
+    },
+    "c8": {
+      "tokens": 592,
+      "perplexity": 30.192376200061315,
+      "kl": 0.8890332225772095,
+      "top1_agreement": 0.6621621621621622,
+      "next_token_accuracy": 0.4375,
+      "bytes": 1240560928,
+      "drop_blocks": 8,
+      "choice": {
+        "correct": 28,
+        "both": 6,
+        "total": 64,
+        "predictions": "DDCDCADDCCCCCCCCBCCCDCCCACCDCADCDCCCCCCCACCDCADADCADDDDCADADCACC"
+      },
+      "rounds": [
+        61.095324616642756,
+        61.24704730217921
+      ],
+      "pooled": 61.171091880095105,
+      "timings": [
+        [
+          "28 96 1.56449",
+          "14 96 1.58024",
+          "9 96 1.57187",
+          "18 96 1.56866"
+        ],
+        [
+          "28 96 1.58308",
+          "14 96 1.5688",
+          "9 96 1.5557",
+          "18 96 1.56211"
+        ]
+      ],
+      "cuda_model_mib": 1181.43
+    },
+    "b2": {
+      "tokens": 592,
+      "perplexity": 20.00851734901669,
+      "kl": 0.39005780548008523,
+      "top1_agreement": 0.7635135135135135,
+      "next_token_accuracy": 0.4391891891891892,
+      "bytes": 1469117728,
+      "drop_blocks": 2,
+      "choice": {
+        "correct": 40,
+        "both": 14,
+        "total": 64,
+        "predictions": "ACCDCADCAACBBBDBBDBDBBBBACBDCBDCDBBBCAAABCCDCADBACADCADBACCDCABB"
+      },
+      "cuda_model_mib": 1399.39
+    },
+    "r0": {
+      "tokens": 592,
+      "perplexity": 14.671393670496453,
+      "kl": 0.001575606340668874,
+      "top1_agreement": 0.9915540540540541,
+      "next_token_accuracy": 0.47635135135135137,
+      "bytes": 1545303328,
+      "drop_blocks": 0,
+      "choice": {
+        "correct": 48,
+        "both": 20,
+        "total": 64,
+        "predictions": "ACBDCADCAABBCBDBBDBDBBBBACBDCADBDBCACCBBACBDCADBACBDCADBACBDCABB"
+      },
+      "cuda_model_mib": 1472.05
+    }
+  }
+}
